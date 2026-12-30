@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "zondup": {
+      "command": "python3",
+      "args": ["/absolute/path/to/zondup.py", "mcp"],
+      "env": {
+        "API_URL": "https://zondup.ru",
+        "TOKEN_FILE": "/absolute/path/to/.api-token"
+      }
+    }
+  }
+}

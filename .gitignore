@@ -1,0 +1,7 @@
+.api-token
+.owner-url
+collector.pid
+collector.log
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,26 @@
+[Unit]
+Description=Zondup Linux metrics collector
+Wants=network-online.target
+After=network-online.target
+StartLimitIntervalSec=120
+StartLimitBurst=5
+
+[Service]
+Type=exec
+User=zondup-collector
+Group=zondup-collector
+EnvironmentFile=/etc/zondup-collector/collector.env
+Environment=TOKEN_FILE=/etc/zondup-collector/token
+ExecStart=/bin/bash /usr/local/libexec/zondup-collector/zondup.sh
+Restart=on-failure
+RestartSec=10s
+RestartPreventExitStatus=2 78
+StandardOutput=journal
+StandardError=journal
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target

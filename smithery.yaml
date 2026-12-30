@@ -1,0 +1,22 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      apiUrl:
+        type: string
+        default: "https://zondup.ru"
+        description: "Zondup API origin"
+      tokenFile:
+        type: string
+        default: "./.api-token"
+        description: "Local file path for storing the Zondup workspace API token (mode 0600)"
+  commandFunction: |-
+    (config) => ({
+      command: "python3",
+      args: ["zondup.py", "mcp"],
+      env: {
+        API_URL: config.apiUrl || "https://zondup.ru",
+        TOKEN_FILE: config.tokenFile || "./.api-token"
+      }
+    })
