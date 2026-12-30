@@ -94,6 +94,14 @@ Add it to **Claude Desktop**, **Claude Code**, **Cursor**, or **Windsurf** (see 
 - Create and manage dashboards, sections, panels, Overview pins, and layouts
 - Create, toggle, and inspect PromQL threshold & `absent_over_time` missed-run alerts
 
+### Glama MCP Server Listing
+
+Zondup MCP Server is listed on the [Glama MCP Server Directory](https://glama.ai/mcp/servers/zondup/zondup-cli), where you can:
+- browse the server's tools and check its quality score
+- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector) before installing it
+
+[![Zondup MCP server](https://glama.ai/mcp/servers/zondup/zondup-cli/badges/card.svg)](https://glama.ai/mcp/servers/zondup/zondup-cli)
+
 ---
 
 ## 5. Honest Comparisons
