@@ -67,9 +67,28 @@ printf 'backup_ok{job="pg_nightly"} 1\nbackup_duration_sec{job="pg_nightly"} 47\
 
 ---
 
-## 4. Built-in MCP Server (`python3 zondup.py mcp`)
+## 4. MCP Server: Hosted Remote (`https://zondup.ru/mcp`) & Local `stdio`
 
-Zondup ships with a zero-dependency **Model Context Protocol (MCP)** stdio server built directly into `zondup.py`.
+### Option A · Hosted Remote MCP (Streamable HTTP — no Python required)
+
+Connect directly from ChatGPT, Claude, Cursor, Windsurf, or MCP Inspector:
+
+- **Endpoint:** `https://zondup.ru/mcp` (`streamable-http`)
+- **Authentication:** optional `Authorization: Bearer <API_TOKEN>` or `X-API-Token: <API_TOKEN>` header — or connect keyless and let the agent call `zondup_create_guest` for an instant zero-registration workspace.
+
+```json
+{
+  "mcpServers": {
+    "zondup": {
+      "url": "https://zondup.ru/mcp"
+    }
+  }
+}
+```
+
+### Option B · Local `stdio` MCP (`python3 zondup.py mcp`)
+
+Zondup also ships with a zero-dependency **Model Context Protocol (MCP)** stdio server built directly into `zondup.py`.
 
 Add it to **Claude Desktop**, **Claude Code**, **Cursor**, or **Windsurf** (see [`examples/04-mcp-claude-cursor.json`](examples/04-mcp-claude-cursor.json)):
 

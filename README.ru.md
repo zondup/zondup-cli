@@ -38,7 +38,8 @@ API_URL=https://zondup.ru TOKEN_FILE=./.api-token \
 
 ## Подключение MCP-сервера
 
-См. готовый конфиг в [`examples/04-mcp-claude-cursor.json`](examples/04-mcp-claude-cursor.json).
+- **Удалённый MCP (Streamable HTTP, без установки Python):** `https://zondup.ru/mcp` — работает без ключа (через `zondup_create_guest`) или с заголовком `X-API-Token` / `Authorization: Bearer`.
+- **Локальный `stdio` MCP (`python3 zondup.py mcp`):** готовый конфиг в [`examples/04-mcp-claude-cursor.json`](examples/04-mcp-claude-cursor.json).
 
 ## Гайды и сравнения
 

@@ -1,33 +1,24 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
-  "name": "ru.zondup/zondup-mcp",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.zondup/zondup-cli",
+  "title": "Zondup Monitoring & Custom Metrics",
   "description": "Push Prometheus metrics, monitor VPS/Linux hosts, track cron/n8n heartbeats, and build mobile PromQL dashboards with Web Push alerts — zero-registration guest API included.",
-  "status": "active",
   "repository": {
     "url": "https://github.com/zondup/zondup-cli",
     "source": "github"
   },
   "version": "1.0.0",
   "websiteUrl": "https://zondup.ru/en/",
-  "packages": [
+  "remotes": [
     {
-      "registryType": "oci",
-      "identifier": "python3 zondup.py mcp",
-      "transport": {
-        "type": "stdio"
-      },
-      "environmentVariables": [
+      "type": "streamable-http",
+      "url": "https://zondup.ru/mcp",
+      "headers": [
         {
-          "name": "API_URL",
-          "description": "Zondup server origin (default: https://zondup.ru)",
+          "name": "X-API-Token",
+          "description": "Optional Zondup workspace API token (leave empty to create a zero-registration guest workspace via zondup_create_guest)",
           "isRequired": false,
-          "default": "https://zondup.ru"
-        },
-        {
-          "name": "TOKEN_FILE",
-          "description": "Path to file storing the Zondup API token (0600 permissions)",
-          "isRequired": false,
-          "default": "./.api-token"
+          "isSecret": true
         }
       ]
     }
