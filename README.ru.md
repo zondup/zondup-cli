@@ -2,7 +2,7 @@
 
 [English version (README.md)](README.md) · [Сайт Zondup](https://zondup.ru/) · [Инструкция для ИИ-агентов (`/llms.txt`)](https://zondup.ru/llms.txt)
 
-Отправляйте любые числа (CPU, RAM, диск VPS, задержку API, заказы, погоду, heartbeat задач cron/n8n) **одним текстовым `curl`** или через **ИИ-агента (CLI / MCP)** и получайте **мобильный дашборд с PromQL-графиками и Web Push уведомлениями** за минуту.
+Отправляйте любые числа (CPU, RAM, диск VPS, задержку API, заказы, погоду, heartbeat задач cron/n8n) **одним текстовым `curl`** или через **ИИ-агента (CLI / удалённый MCP)** и получайте **мобильный дашборд с PromQL-графиками, Web Push и Telegram-уведомлениями (Pro)** за минуту.
 
 - **Гостевой API без регистрации (`POST /v1/guest`):** ИИ-агент (Claude Code, Cursor, Codex, Hermes) сам создаёт рабочий кабинет и возвращает живую ссылку на телефон за ~20 секунд.
 - **Текстовый Prometheus (`POST /v1/metrics`):** без Grafana Alloy, protobuf `remote_write` и отдельного VPS под мониторинг.

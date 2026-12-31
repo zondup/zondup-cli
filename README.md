@@ -2,7 +2,7 @@
 
 [Русская версия (README.ru.md)](README.ru.md) · [English Website](https://zondup.ru/en/) · [AI Agent Guide (`/llms.txt`)](https://zondup.ru/llms.txt) · [APIs.json](https://zondup.ru/apis.json)
 
-Push any numeric metric (CPU, RAM, disk, API latency, prices, sales, weather, cron/n8n heartbeats) with a **single plain-text `curl`** or through an **AI agent (CLI / MCP)** and open a clean **mobile dashboard with PromQL charts and Web Push alerts** in under 60 seconds.
+Push any numeric metric (CPU, RAM, disk, API latency, prices, sales, weather, cron/n8n heartbeats) with a **single plain-text `curl`** or through an **AI agent (CLI / hosted MCP)** and open a clean **mobile dashboard with PromQL charts, Web Push, and Pro Telegram alerts** in under 60 seconds.
 
 - **Zero-registration guest API (`POST /v1/guest`):** your AI coding agent (Claude Code, Cursor, Codex, Windsurf, Hermes) can spin up a live workspace and return a working mobile URL in ~20 seconds — no manual signup or API-key copy-paste required.
 - **Plain-text Prometheus ingestion (`POST /v1/metrics`):** no Grafana Alloy, no Snappy-protobuf `remote_write`, no extra monitoring VPS to maintain.
@@ -136,7 +136,7 @@ Zondup MCP Server is listed on the [Glama MCP Server Directory](https://glama.ai
 
 - **Guest ($0, zero signup):** 1 dashboard, 3 panels, 3 metrics, 1 alert, 15m retention.
 - **Free ($0, commercial use allowed):** 1 dashboard, 20 panels, 20 metrics, 40 active series, 5 alerts, 5 read-only share links, 3-day retention.
-- **Pro (93-day retention, 10 dashboards, 100 metrics, 200 series, 50 alerts):** online checkout currently supports Russian cards & SBP. Need Pro with an international card? Join the waitlist at [zondup.ru/en/#waitlist](https://zondup.ru/en/#waitlist) or email `support@zondup.ru`.
+- **Pro (93-day retention, 10 dashboards, 100 metrics, 200 series, 50 alerts, Telegram notifications):** online checkout currently supports Russian cards & SBP. Need Pro with an international card? Join the waitlist at [zondup.ru/en/#waitlist](https://zondup.ru/en/#waitlist) or email `support@zondup.ru`.
 
 ## License
 
