@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.zondup/zondup-cli",
   "title": "Zondup Monitoring & Custom Metrics",
-  "description": "Push Prometheus metrics, monitor VPS/Linux hosts, track cron/n8n heartbeats, and build mobile PromQL dashboards with Web Push alerts — zero-registration guest API included.",
+  "description": "Hosted Prometheus metrics, mobile PromQL dashboards & Web Push alerts with zero-signup guest API.",
   "repository": {
     "url": "https://github.com/zondup/zondup-cli",
     "source": "github"
